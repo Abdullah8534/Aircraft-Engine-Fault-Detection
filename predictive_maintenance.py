@@ -188,7 +188,7 @@ results = pd.DataFrame({
 
 })
 
-Results
+print(results)
 
 importance = pd.Series(
     rf.feature_importances_,
